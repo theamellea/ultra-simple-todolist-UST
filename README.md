@@ -4,7 +4,9 @@ A lightweight, borderless, always-on-top desktop to-do list for Windows with col
 
 > [!NOTE]
 > **Windows SmartScreen Note:**
-> Because this app is unsigned, Windows may show *"Windows protected your PC"*. Click **More info** → **Run anyway** to launch it. *(Don't worry, it's completely safe—not phishing or malware, just a pure small project. Check the `.py` file to inspect the code).*
+> Because this app is unsigned, Windows may show *"Windows protected your PC"*.
+
+= Click **More info** → **Run anyway** to launch it. *(Don't worry, it's completely safe—not phishing or malware, just a pure small project. Check the `.py` file to inspect the code).*
 
 ## Controls & Shortcuts
 * **Move Window:** Drag the `•••` grip bar at the very top.
@@ -27,7 +29,9 @@ Daftar tugas (*to-do list*) desktop ringan, tanpa bingkai, dan selalu berada di 
 
 > [!NOTE]
 > **Catatan Windows SmartScreen:**
-> Karena aplikasi ini tidak memiliki tanda tangan digital (*unsigned*), Windows mungkin menampilkan *"Windows protected your PC"*. Klik **More info** → **Run anyway** untuk menjalankannya. *(Tenang saja, ini aman kok, bukan phishing/malware, murni proyek kecil saja — cek file `.py` untuk melihat kodenya).*
+> Karena aplikasi ini tidak memiliki tanda tangan digital (*unsigned*), Windows mungkin menampilkan *"Windows protected your PC"*.
+
+= Klik **More info** → **Run anyway** untuk menjalankannya. *(Tenang saja, ini aman kok, bukan phishing/malware, murni proyek kecil saja — cek file `.py` untuk melihat kodenya).*
 
 ## Kontrol & Pintasan
 

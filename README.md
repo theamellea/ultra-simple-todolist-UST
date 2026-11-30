@@ -44,7 +44,7 @@ Daftar tugas (*to-do list*) desktop ringan, tanpa bingkai, dan selalu berada di 
 * **Buka / Lipat:** Klik `▼` / `▶` untuk menampilkan atau menyembunyikan sub-tugas.
 * **Selesaikan Tugas:** Klik kiri pada teks tugas atau tanda bulat (*bullet*).
 * **Edit Tugas:** Klik `✎`, ketik perubahan, lalu tekan `Enter`.
-* **Urutkan Ulang Tugas:** Tarik pegangan `≡` di sebelah kiri.
+* **Urutkan?Seret Tugas:** Tarik pegangan `≡` di sebelah kiri.
 * **Hapus Tugas:** Klik kanan pada baris tugas mana saja.
 * **Impor / Ekspor JSON:** Klik `↓` untuk memuat atau `↑` untuk menyimpan daftar tugas Anda sebagai file `.json`.
 * **Tutup Aplikasi:** Klik kanan pada bilah atas atau area latar belakang yang kosong.

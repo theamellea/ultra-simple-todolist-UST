@@ -46,7 +46,7 @@ Daftar tugas (*to-do list*) desktop ringan, tanpa bingkai, dan selalu berada di 
 * **Edit Tugas:** Klik `✎`, ketik perubahan, lalu tekan `Enter`.
 * **Urutkan Tugas:** Tarik pegangan `≡` di sebelah kiri.
 * **Hapus Tugas:** Klik kanan pada baris tugas mana saja.
-* **Impor / Ekspor JSON:** Klik `↓` untuk memuat atau `↑` untuk menyimpan daftar tugas Anda sebagai file `.json`.
+* **Impor / Ekspor Tugas (.JSON):** Klik `↓` untuk memuat atau `↑` untuk menyimpan daftar tugas Anda sebagai file `.json`.
 * **Tutup Aplikasi:** Klik kanan pada bilah atas atau area latar belakang yang kosong.
 
 > **Tips — Menutup Aplikasi & Jendela Ganda:** Karena aplikasi ini didesain tanpa *title bar*, lakukan **klik kanan** pada bar geser paling atas (`•••`), atau lewat area latar belakang kosong untuk menutupnya dengan bersih, atau hentikan lewat **Task Manager**.

@@ -1,4 +1,4 @@
-# 🇺🇸 # Ultra Simple 'Floating' To-do list (UST) [Windows]
+# 🇺🇸 Ultra Simple 'Floating' To-do list (UST) [Windows]
 
 A lightweight, borderless, always-on-top desktop to-do list for Windows with collapsible subtasks and JSON import/export support.
 

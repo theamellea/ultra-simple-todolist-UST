@@ -24,7 +24,7 @@ A lightweight, borderless, always-on-top desktop to-do list for Windows with col
 > **Tip — Closing & Multiple Windows:** Because this app has no title bar, **right-click** on the top grip bar (`•••`), or any empty background area to exit cleanly, or end the task in **Task Manager**.
 
 
-=============================================
+===========================================
 # 🇮🇩 Daftar Tugas 'Melayang' Ultra Simpel (UST) [Windows]
 
 Daftar tugas (*to-do list*) desktop ringan, tanpa bingkai, dan selalu berada di lapisan paling atas (*always-on-top*) untuk Windows dengan fitur sub-tugas yang dapat dibuka-tutup serta dukungan impor/ekspor JSON.

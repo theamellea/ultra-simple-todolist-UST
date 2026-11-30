@@ -1,0 +1,52 @@
+[
+    {
+        "text": "Daily Routine",
+        "done": false,
+        "subtasks": [
+            {
+                "text": "Morning workout 20 mins",
+                "done": true
+            },
+            {
+                "text": "Baca buku 15 halaman",
+                "done": true
+            },
+            {
+                "text": "Review jadwal hari ini",
+                "done": false
+            }
+        ]
+    },
+    {
+        "text": "Project & Study",
+        "done": false,
+        "subtasks": [
+            {
+                "text": "Build minimalist timer app",
+                "done": true
+            },
+            {
+                "text": "Rapikan dokumentasi GitHub",
+                "done": false
+            },
+            {
+                "text": "Practice English listening",
+                "done": false
+            }
+        ]
+    },
+    {
+        "text": "Weekend Errands",
+        "done": true,
+        "subtasks": [
+            {
+                "text": "Beli kopi & stok camilan",
+                "done": true
+            },
+            {
+                "text": "Clean up desktop folders",
+                "done": true
+            }
+        ]
+    }
+]

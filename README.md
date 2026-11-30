@@ -22,7 +22,7 @@ How-to?
 * **Close App:** Right-click on the top bar or an empty background area.
 
 
-===================================================================================================
+=============================================
 # 🇮🇩 Daftar Tugas 'Melayang' Ultra Simpel (UST)
 
 Daftar tugas (*to-do list*) desktop ringan, tanpa bingkai, dan selalu berada di lapisan paling atas (*always-on-top*) untuk Windows dengan fitur sub-tugas yang dapat dibuka-tutup serta dukungan impor/ekspor JSON.

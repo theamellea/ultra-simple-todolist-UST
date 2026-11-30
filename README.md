@@ -21,6 +21,8 @@ A lightweight, borderless, always-on-top desktop to-do list for Windows with col
 * **Import / Export JSON:** Click `↓` to load or `↑` to save your task list as a `.json` file.
 * **Close App:** Right-click on the top bar or an empty background area.
 
+* > **Tip — Closing & Multiple Windows:** Because this app has no title bar, **right-click** on the top grip bar (`•••`) or any empty background area to exit cleanly. Avoid launching the `.exe` multiple times, as new windows will stack directly over existing ones—if multiple instances are running, close them via right-click or end the task in **Task Manager**.
+
 
 =============================================
 # 🇮🇩 Daftar Tugas 'Melayang' Ultra Simpel (UST)
@@ -46,4 +48,6 @@ Daftar tugas (*to-do list*) desktop ringan, tanpa bingkai, dan selalu berada di 
 * **Hapus Tugas:** Klik kanan pada baris tugas mana saja.
 * **Impor / Ekspor JSON:** Klik `↓` untuk memuat atau `↑` untuk menyimpan daftar tugas Anda sebagai file `.json`.
 * **Tutup Aplikasi:** Klik kanan pada bilah atas atau area latar belakang yang kosong.
+
+> **Tips — Menutup Aplikasi & Jendela Ganda:** Karena aplikasi ini didesain tanpa *title bar*, lakukan **klik kanan** pada bar geser paling atas (`•••`) atau area latar belakang kosong untuk menutupnya dengan bersih. Hindari membuka file `.exe` berkali-kali karena jendela baru akan menumpuk persis di atas jendela lama—jika terlanjur terbuka lebih dari satu, tutup semuanya lewat klik kanan atau hentikan lewat **Task Manager**.
 

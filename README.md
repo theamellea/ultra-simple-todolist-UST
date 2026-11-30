@@ -41,7 +41,7 @@ Daftar tugas (*to-do list*) desktop ringan, tanpa bingkai, dan selalu berada di 
 * **Ubah Ukuran Jendela:** Tarik tepi atau sudut mana saja pada jendela.
 * **Tambah Tugas Utama:** Ketik di kolom `+ New Task (Enter)` lalu tekan `Enter`.
 * **Tambah Sub-tugas:** Klik `+` di sisi kanan tugas utama.
-* **Buka / Lipat:** Klik `▼` / `▶` untuk menampilkan atau menyembunyikan sub-tugas.
+* **Buka / Lipat Tugas:** Klik `▼` / `▶` untuk menampilkan atau menyembunyikan sub-tugas.
 * **Selesaikan Tugas:** Klik kiri pada teks tugas atau tanda bulat (*bullet*).
 * **Edit Tugas:** Klik `✎`, ketik perubahan, lalu tekan `Enter`.
 * **Urutkan Tugas:** Tarik pegangan `≡` di sebelah kiri.

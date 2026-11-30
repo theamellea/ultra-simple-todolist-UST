@@ -1,4 +1,4 @@
-# 🇺🇸 # Ultra Simple 'Floating' To-do list (UST)
+# 🇺🇸 # Ultra Simple 'Floating' To-do list (UST) [Windows]
 
 A lightweight, borderless, always-on-top desktop to-do list for Windows with collapsible subtasks and JSON import/export support.
 
@@ -25,7 +25,7 @@ A lightweight, borderless, always-on-top desktop to-do list for Windows with col
 
 
 =============================================
-# 🇮🇩 Daftar Tugas 'Melayang' Ultra Simpel (UST)
+# 🇮🇩 Daftar Tugas 'Melayang' Ultra Simpel (UST) [Windows]
 
 Daftar tugas (*to-do list*) desktop ringan, tanpa bingkai, dan selalu berada di lapisan paling atas (*always-on-top*) untuk Windows dengan fitur sub-tugas yang dapat dibuka-tutup serta dukungan impor/ekspor JSON.
 

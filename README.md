@@ -33,7 +33,7 @@ Daftar tugas (*to-do list*) desktop ringan, tanpa bingkai, dan selalu berada di 
 > **Catatan Windows SmartScreen:**
 > Karena aplikasi ini tidak memiliki tanda tangan digital (*unsigned*), Windows mungkin menampilkan *"Windows protected your PC"*.
 >
-> = Klik **More info** → **Run anyway** untuk menjalankannya. *(Tenang saja, ini aman kok, bukan phishing/malware, murni proyek kecil saja — cek file `.py` untuk melihat kodenya).*
+> = Klik **More info** → **Run anyway** untuk menjalankannya. *(Ini aseli loh rek, bukan phishing/malware/virus co, murni proyek iseng — cek file `.py` untuk melihat kodenya).*
 
 ## Kontrol & Pintasan
 
